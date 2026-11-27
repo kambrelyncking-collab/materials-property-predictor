@@ -1,0 +1,7 @@
+mp-api
+matminer
+pymatgen
+scikit-learn
+pandas
+numpy
+matplotlib
