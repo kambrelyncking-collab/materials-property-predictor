@@ -29,6 +29,18 @@ Adding structure features improved MAE on all five folds, with a mean improvemen
 2. Get a Materials Project API key at materialsproject.org and set it as an environment variable: `setx MP_API_KEY "your_key"`, then restart VS Code.
 3. Run `materials_property_predictor.py` as a notebook, top to bottom. The first run downloads data and caches intermediate results to `.pkl` files. Later runs load from cache.
 
+## Data Source & Attribution
+
+This project uses computational materials data obtained from the [Materials Project](https://materialsproject.org/) through its API. The Materials Project is an open scientific database providing calculated properties of inorganic materials to support materials research and discovery.
+
+The dataset includes approximately 10,000 inorganic materials used to investigate the relationship between chemical composition, crystal structure, and electronic band gap.
+
+Machine learning models, feature engineering, validation, and experimental comparisons were developed independently as part of this portfolio project. The underlying materials data and calculated reference properties originate from the Materials Project.
+
+**Data source:** [Materials Project](https://materialsproject.org/)
+
+**Citation:** Jain, A., et al. (2013). *Commentary: The Materials Project: A materials genome approach to accelerating materials innovation.* APL Materials, 1, 011002. https://doi.org/10.1063/1.4812323
+
 ## Next steps
 
 - Smaller CrystalNN summaries (for example, means only, or a feature subset)
